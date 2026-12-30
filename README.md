@@ -1,70 +1,65 @@
-<h1 align="center">Hi there, I'm Pranali Shinde👋</h1>
+# Hi there, I'm Pranali Shinde 👋
 
-<p align="center">
- 📊 Decoding Data | 📊 Analyzing Patterns | 💡 Solving Problems | 🚀 Growing with Purpose 
-</p>
+### Data Analyst | SQL | Power BI | Python | Excel | Business Analytics
+
+📊 Turning raw data into meaningful insights  
+💡 Solving business problems through data and automation  
+🚀 Building data-driven solutions that make processes smarter and more efficient.
 
 ---
 
-## 👩‍💻 About Me  
-🎓 Final-year Electronics & Telecommunication Engineering student
+## 👩‍💻 About Me
 
-💻 Exploring Data Science, Machine Learning & AI
+I'm a Data Analyst with nearly **1 year of professional experience**, working with business and healthcare data to generate actionable insights and improve operational efficiency.
 
-📊 Skilled in Python, Pandas, EDA, Data Visualization, SQL, Excel, PowerBI
+- 💼 Currently working as a **Data Analyst at Narayana Nethralaya**.
+- 📊 Experienced in SQL, Power BI, Excel, Python and Google Sheets.
+- 📈 Skilled in KPI tracking, business reporting, funnel analysis and dashboard development.
+- 🤖 Interested in AI-powered automation, workflow optimisation and intelligent business solutions.
+- 🏥 Experienced in healthcare analytics, patient appointment tracking and operational performance analysis.
+- 🎓 Electronics & Telecommunication Engineering graduate and certified in Data Science.
 
-🚀 Passionate about building innovative tech solutions
-
-## 🌟 What I’m Working On
-📌 Sports Analytics – Experimenting with cricket ball tracking and performance analysis ideas.
-
-📚 Data Visualization Dashboards – Building interactive dashboards using Power BI and Python.
-
-🛠 Python & Exploratory Data Analysis (EDA) – Applying statistical techniques, data cleaning, and visualization to uncover insights from sports datasets..
-
-✨ Lifelong learner with a growth mindset
 ---
 
-## 💼 Tools I Use  
+## 💼 Professional Experience & Impact
+
+**Data Analyst | Narayana Nethralaya**
+
+Working on business intelligence, operational analytics and process automation.
+
+- Developed interactive Power BI dashboards for tracking revenue, appointments, counsellor performance and business KPIs.
+- Analysed patient lead-to-appointment-to-surgery funnels to identify performance trends and improvement opportunities.
+- Built a WhatsApp appointment-booking automation solution integrated with Google Sheets.
+- Worked on AI-powered calling and appointment automation workflows to streamline patient communication.
+- Supported data-driven initiatives contributing to an 18% increase in appointments and 12% improvement in conversion.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Healthcare Analytics & Business Intelligence
+- Developed dashboards to monitor revenue, appointment trends and operational performance.
+- Analysed doctor-wise and counsellor-wise performance.
+- Tracked business KPIs and patient conversion funnels.
+
+### 2. WhatsApp Appointment Booking Automation
+- Built an automated appointment-booking workflow.
+- Integrated Google Sheets for appointment data management.
+- Streamlined patient appointment scheduling and tracking.
+
+### 3. AI-Powered Calling Automation
+- Worked on an AI-powered calling workflow for handling patient enquiries and appointment scheduling.
+- Helped automate approximately 80% of inbound patient-call handling through the AI call-centre flow.
+
+### 4. E-commerce Sales Analytics
+- Analysed sales performance and business trends.
+- Used SQL and data visualisation to derive actionable business insights.
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### Programming & Data Analysis
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-76B900?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black" />
-</p>
-
----
-
-## 📈 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=PranaliiShinde&show_icons=true&theme=radical" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranaliiShinde&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
-<p align="center">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=PranaliiShinde&theme=dracula&custom_title=Pranali%20Shinde's%20Contribution%20Graph&hide_border=true&area=true&radius=16&bg_color=1a1a1a&line=ff007f&point=ff007f&color=ffffff" alt="Contribution Graph" />
-
-</p>
-
-
----
-
-## 🔗 Let's Connect  
-<p>
-  <a href="https://www.linkedin.com/in/pranaliishinde09/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-
-
-  <a href="mailto:pranalishinde0909@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-> _"The goal is to turn data into information, and information into insight."_ – Carly Fiorina
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for
